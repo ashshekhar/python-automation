@@ -24,6 +24,6 @@ The Selenium scripts also need Chrome and ChromeDriver.
 ## Before you run them
 
 - `fileIO.py` uses file paths from my computer. Change them to yours.
-- `watherApiKey.py` needs your own [OpenWeather](https://openweathermap.org/api) API key.
+- `watherApiKey.py` needs your own [OpenWeather](https://openweathermap.org/api) API key in the `OPENWEATHER_API_KEY` environment variable.
 - `organize.py` does not run as written, because it calls `os.path` as a function. Use `pathlib.Path` instead. It moves every file in the current folder, so test it on copies.
 - The web scripts are from 2020, and the sites they use may have changed.
