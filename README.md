@@ -1,19 +1,29 @@
-# Using Python for Automation
-### LinkedIn Course by Sam Pettus
+# Using Python for automation
 
-### Course Certification : [View Certificate](https://github.com/ashshekhar/python-automation/blob/master/course-certification/Using%20Python%20for%20Automation.pdf)
+Exercises from the LinkedIn Learning course by Sam Pettus. [View my certificate](course-certification/Using%20Python%20for%20Automation.pdf).
 
+## Exercises
 
-### Course Description:
+| Folder | What it covers |
+|---|---|
+| `auto-organize-directory/` | Sorting files into folders by type |
+| `automate-fileIO/` | Splitting records into pass and fail files |
+| `automate-terminal-commands/` | Running another program with `subprocess` |
+| `automating-api-calls/` | Making API requests, with and without a key |
+| `beautiful-soup-web-scraping/` | Scraping websites with Requests and Beautiful Soup |
+| `selenium-web-browsing/` | Filling in forms, dragging and dropping, and waiting for a page with Selenium |
 
-1. `auto-organize-directory` : Organizing a cluster of files with different extensions into sub-directories
+## Setup
 
-2. `automate-fileIO` :  Using file IO on `fileIO.py` to create branch text files `passFile.txt` and `failFile.txt`
+```bash
+pip install requests beautifulsoup4 selenium
+```
 
-3. `automate-terminal-commands` : Using `subprocess` library in `script.py` to automate calls for `example.py` program
+The Selenium scripts also need Chrome and ChromeDriver.
 
-4. `automating-api-calls` : Creating API requests which require `unique identification keys` and parsing them through JSON
+## Before you run them
 
-5. `beautiful-soup-web-scraping` : Using `requests` and `Beautiful Soup` libraries to scrape multi-page websites
-
-6. `selenium-web-browsing` : Using `selenium` library and `chromedriver` to create a bot for multiple field inputs (`webBrowse.py`); drag and drop implementation (`dragAndDrop.py`) and implementing `WebDriverWait` for launching Google Earth webpage (`googleEarthBrowse.py`)
+- `fileIO.py` uses file paths from my computer. Change them to yours.
+- `watherApiKey.py` needs your own [OpenWeather](https://openweathermap.org/api) API key.
+- `organize.py` does not run as written, because it calls `os.path` as a function. Use `pathlib.Path` instead. It moves every file in the current folder, so test it on copies.
+- The web scripts are from 2020, and the sites they use may have changed.
